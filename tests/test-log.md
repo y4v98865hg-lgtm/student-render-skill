@@ -125,7 +125,7 @@ Skill：`view-to-render`
 | 项 | 内容 |
 |---|---|
 | Skill 版本 | v1.1（commit fd2819d） |
-| 输入 | `tests/evidence/01_execution.png` 中所示底图：Rhino 整场地白模轴测（1206×714，含场地基座与周边建筑），非展厅单体视图 |
+| 输入 | `tests/evidence/01_execution_input_prompt.png` 中所示底图：Rhino 整场地白模轴测（1206×714，含场地基座与周边建筑），非展厅单体视图 |
 | 提示词 | 按 SKILL.md 第 4 节步骤 3 写法，显式写明"长宽比 2.17，不能变宽、不能变方""32 m : 17 m = 1.88 : 1""只允许改变材质、光照、人物与展陈密度" |
 | 工具 | 豆包图像编辑（图生图，以底图为参考图） |
 | 输出 | `examples/output/run-03/T4_axon_daylight.png`（1995×1182） |
